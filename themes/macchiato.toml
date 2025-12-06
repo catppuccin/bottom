@@ -18,7 +18,7 @@ high_battery_color = "#a6da95"
 medium_battery_color = "#eed49f"
 low_battery_color = "#ed8796"
 [styles.tables]
-headers = {color = "#f4dbd6"}
+headers = {color = "#f4dbd6", bold = true}
 [styles.graphs]
 graph_color = "#a5adcb"
 legend_text = {color = "#a5adcb"}
@@ -29,3 +29,5 @@ widget_title = {color = "#f0c6c6"}
 text = {color = "#cad3f5"}
 selected_text = {color = "#181926", bg_color = "#c6a0f6"}
 disabled_text = {color = "#24273a"}
+# Only on Linux
+thread_text = {color = "#a6da95"}

@@ -30,7 +30,7 @@ high_battery_color = "#{{ palette.green.hex }}"
 medium_battery_color = "#{{ palette.yellow.hex }}"
 low_battery_color = "#{{ palette.red.hex }}"
 [styles.tables]
-headers = {color = "#{{ palette.rosewater.hex }}"}
+headers = {color = "#{{ palette.rosewater.hex }}", bold = true}
 [styles.graphs]
 graph_color = "#{{ palette.subtext0.hex }}"
 legend_text = {color = "#{{ palette.subtext0.hex }}"}
@@ -41,3 +41,5 @@ widget_title = {color = "#{{ palette.flamingo.hex }}"}
 text = {color = "#{{ palette.text.hex }}"}
 selected_text = {color = "#{{ palette.crust.hex }}", bg_color = "#{{ palette.mauve.hex }}"}
 disabled_text = {color = "#{{ palette.base.hex }}"}
+# Only on Linux
+thread_text = {color = "#{{ palette.green.hex }}"}
