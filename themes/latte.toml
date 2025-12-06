@@ -28,6 +28,6 @@ selected_border_color = "#ea76cb"
 widget_title = {color = "#dd7878"}
 text = {color = "#4c4f69"}
 selected_text = {color = "#dce0e8", bg_color = "#8839ef"}
-disabled_text = {color = "#eff1f5"}
+# disabled_text = {color = "#eff1f5"}
 # Only on Linux
 thread_text = {color = "#40a02b"}

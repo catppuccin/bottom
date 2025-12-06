@@ -40,6 +40,6 @@ selected_border_color = "#{{ palette.pink.hex }}"
 widget_title = {color = "#{{ palette.flamingo.hex }}"}
 text = {color = "#{{ palette.text.hex }}"}
 selected_text = {color = "#{{ palette.crust.hex }}", bg_color = "#{{ palette.mauve.hex }}"}
-disabled_text = {color = "#{{ palette.base.hex }}"}
+# disabled_text = {color = "#{{ palette.base.hex }}"}
 # Only on Linux
 thread_text = {color = "#{{ palette.green.hex }}"}
